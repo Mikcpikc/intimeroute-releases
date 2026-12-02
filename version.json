@@ -1,6 +1,6 @@
 {
- "version": "0.2.223",
- "url": "https://github.com/Mikcpikc/intimeroute-releases/releases/download/v0.2.223/IntimeRoute-0.2.223.apk",
- "note": "Prevodi: imena modulov (domov, nastavitve)",
- "date": "2026-12-02T14:40:10Z"
+ "version": "0.2.224",
+ "url": "https://github.com/Mikcpikc/intimeroute-releases/releases/download/v0.2.224/IntimeRoute-0.2.224.apk",
+ "note": "Shipment.isDocumentReturn: prepoznava povratne dokumentacije -DOK",
+ "date": "2026-12-02T17:43:21Z"
 }
