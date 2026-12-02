@@ -1,6 +1,6 @@
 {
- "version": "0.2.228",
- "url": "https://github.com/Mikcpikc/intimeroute-releases/releases/download/v0.2.228/IntimeRoute-0.2.228.apk",
- "note": "Prevodi: nastavitve države in samo načrt poti",
- "date": "2026-12-02T19:08:56Z"
+ "version": "0.2.229",
+ "url": "https://github.com/Mikcpikc/intimeroute-releases/releases/download/v0.2.229/IntimeRoute-0.2.229.apk",
+ "note": "Net: HR testni strežnik in zapora pisanja (samo branje) na ravni HTTP",
+ "date": "2026-12-02T19:10:51Z"
 }
