@@ -1,6 +1,6 @@
 {
- "version": "0.2.238",
- "url": "https://github.com/Mikcpikc/intimeroute-releases/releases/download/v0.2.238/IntimeRoute-0.2.238.apk",
- "note": "ViewModel: naloži razdalje po cestah ob spremembi ture, ob napaki zračna črta",
- "date": "2026-12-04T09:38:36Z"
+ "version": "0.2.239",
+ "url": "https://github.com/Mikcpikc/intimeroute-releases/releases/download/v0.2.239/IntimeRoute-0.2.239.apk",
+ "note": "Nastavitve: ključ openrouteservice / naslov OSRM in stanje cest",
+ "date": "2026-12-04T09:39:06Z"
 }
