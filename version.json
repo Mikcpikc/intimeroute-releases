@@ -1,6 +1,6 @@
 {
- "version": "0.2.242",
- "url": "https://github.com/Mikcpikc/intimeroute-releases/releases/download/v0.2.242/IntimeRoute-0.2.242.apk",
- "note": "Roads.covers: tabela že pokriva točke – brez novega klica",
- "date": "2026-12-05T11:38:26Z"
+ "version": "0.2.243",
+ "url": "https://github.com/Mikcpikc/intimeroute-releases/releases/download/v0.2.243/IntimeRoute-0.2.243.apk",
+ "note": "Ceste: nov klic samo, ko se pojavi nova točka (varčevanje s kvoto)",
+ "date": "2026-12-05T11:38:28Z"
 }
