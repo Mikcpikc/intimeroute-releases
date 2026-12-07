@@ -1,6 +1,6 @@
 {
- "version": "0.2.244",
- "url": "https://github.com/Mikcpikc/intimeroute-releases/releases/download/v0.2.244/IntimeRoute-0.2.244.apk",
- "note": "Roads: hitro iskanje po GeoPoint brez String.format (popravek zatikanja)",
- "date": "2026-12-07T08:19:07Z"
+ "version": "0.2.245",
+ "url": "https://github.com/Mikcpikc/intimeroute-releases/releases/download/v0.2.245/IntimeRoute-0.2.245.apk",
+ "note": "Izračun poti v ozadju (ne blokira zaslona – popravek \"aplikacija se ne odziva\")",
+ "date": "2026-12-07T08:22:58Z"
 }
